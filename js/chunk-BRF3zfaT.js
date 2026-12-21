@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=["api","v1","v2","edge-api"];var t=/^[._~-]*[a-z0-9][a-z0-9._~-]*$/;function n(e){let t=3735928559,n=1103547991;for(let r=0;r<e.length;r++){let i=e.charCodeAt(r);t=Math.imul(t^i,2654435761),n=Math.imul(n^i,1597334677)}return t=Math.imul(t^t>>>16,2246822507),t^=Math.imul(n^n>>>13,3266489909),n=Math.imul(n^n>>>16,2246822507),n^=Math.imul(t^t>>>13,3266489909),(n&65535)*2**32+(t>>>0)}var r=/^\d{15}(?:\n\d{15})*$/;export{r as i,e as n,n as r,t};
