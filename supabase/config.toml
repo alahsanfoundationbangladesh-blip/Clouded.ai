@@ -1,0 +1,7 @@
+# Supabase CLI config for Al Ahsan AI.
+# Replace project_id with your own project reference (Dashboard → Project Settings → General).
+project_id = "your-project-ref"
+
+[functions.chat]
+# Only signed-in users (valid Supabase JWT) can call the chat engine.
+verify_jwt = true
